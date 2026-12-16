@@ -26,7 +26,7 @@ You need:
 Then, in Claude Code:
 
 ```
-/plugin marketplace add royzipuff/hapoalim-xnes-trackers
+/plugin marketplace add royzipuff/financial-trackers
 /plugin install hapoalim-xnes@hapoalim-xnes-trackers
 ```
 
