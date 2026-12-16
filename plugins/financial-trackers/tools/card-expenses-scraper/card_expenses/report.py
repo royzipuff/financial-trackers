@@ -23,7 +23,7 @@ def write_markdown(out: dict, path: Path) -> None:
          f"(a statement debited on the 2nd covers the month before). Foreign charges converted at "
          f"{', '.join(f'{k} {v}' for k, v in out['fx'].items() if k != 'source')} — {out['fx']['source']}. "
          f"USD column @ {rate}" + (f" ({out['usd_source']})" if out.get("usd_source") else "") +
-         ". Derived output: regenerate with `/cc-analysis`.", "",
+         ". Derived output: regenerate with `/hapoalim-cc-analysis`.", "",
          "## Headline", "", "| Metric | ILS | USD | Detail |", "|---|---:|---:|---|"]
     for k in ins["kpis"]:
         L.append(f"| {k['label']} | {_ils(k['value'])} | {_usd(k['value'], rate)} | {k['detail']} |")

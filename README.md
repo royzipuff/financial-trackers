@@ -9,7 +9,7 @@ Everything it reads stays on your computer.
 | `/scrape-hapoalim` | Bank balances (₪ and foreign currency), your cards' next charge, the mortgage balance |
 | `/scrape-xnes` | Your Xnes holdings as an `.xlsx` (same layout as the platform's own export), with cash |
 | `/scrape-mytrade` | Every security in your Poalim MyTrade account, with totals in ₪ and $ |
-| `/cc-analysis` | Your Hapoalim credit-card spending: per month, per business, categories, recurring charges, flags |
+| `/hapoalim-cc-analysis` | Your Hapoalim credit-card spending: per month, per business, categories, recurring charges, flags |
 
 It only reads. It never pays, transfers, trades or changes anything.
 

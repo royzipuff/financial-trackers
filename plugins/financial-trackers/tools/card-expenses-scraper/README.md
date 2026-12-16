@@ -3,7 +3,7 @@
 Reads the last six closed statements plus the open cycle of every Bank Hapoalim
 credit card (logged-in portal, Claude in Chrome), and writes a monthly breakdown
 by business name with insights: where the money goes, what recurs, and what is
-worth a flag. Run it with **`/cc-analysis`** (`.claude/skills/cc-analysis/SKILL.md`).
+worth a flag. Run it with **`/hapoalim-cc-analysis`** (`skills/hapoalim-cc-analysis/SKILL.md` in the plugin).
 
 ```
 extraction/extract.js      in-page extractor (Claude in Chrome javascript_tool)

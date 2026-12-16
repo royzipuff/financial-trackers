@@ -1,9 +1,9 @@
 ---
-name: cc-analysis
-description: Credit-card expense analysis — read the last 6 closed statements + the open cycle of every Bank Hapoalim credit card from the logged-in portal, break spending down by business name per month, and report top merchants, categories, recurring charges, a monthly budget and flags. Use when the user says "/cc-analysis", "card expenses", "analyze my credit cards" or "where is my money going".
+name: hapoalim-cc-analysis
+description: Credit-card expense analysis — read the last 6 closed statements + the open cycle of every Bank Hapoalim credit card from the logged-in portal, break spending down by business name per month, and report top merchants, categories, recurring charges, a monthly budget and flags. Use when the user says "/hapoalim-cc-analysis", "card expenses", "analyze my credit cards" or "where is my money going".
 ---
 
-# /cc-analysis — credit-card expenses
+# /hapoalim-cc-analysis — credit-card expenses
 
 **Where things are.** The plugin's code is in `${CLAUDE_PLUGIN_ROOT}` (if that shows up
 unfilled, it is the folder two levels above this skill's base directory). Run every
