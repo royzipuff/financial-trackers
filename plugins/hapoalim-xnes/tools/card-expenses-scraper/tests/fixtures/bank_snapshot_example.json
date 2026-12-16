@@ -1,0 +1,32 @@
+{
+ "source": "Bank Hapoalim",
+ "snapshot_date": "16/09/2025",
+ "accounts": [
+  {
+   "foreign_balances": [
+    {
+     "currency": "USD",
+     "balance": 1000.0,
+     "balance_ils": 3700.0
+    },
+    {
+     "currency": "EUR",
+     "balance": 500.0,
+     "balance_ils": 2000.0
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "label": "מסטרקארד •1111",
+   "upcoming_charge": 1191.6,
+   "debit_date": "02/10/2025"
+  },
+  {
+   "label": "ויזה •2222",
+   "upcoming_charge": 619.0,
+   "debit_date": "02/10/2025"
+  }
+ ]
+}

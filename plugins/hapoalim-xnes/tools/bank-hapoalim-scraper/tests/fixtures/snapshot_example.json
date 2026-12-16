@@ -1,0 +1,31 @@
+{
+  "bank_name": "Bank Hapoalim",
+  "snapshot_date": "15/03/2026",
+  "snapshot_time": "15/03/2026, at 09:30",
+  "accounts": [
+    {
+      "account_id": "12-100-111111",
+      "currency": "ILS",
+      "current_balance": 25000.0,
+      "withdrawal_balance": 30000.0,
+      "credit_limit": 5000.0,
+      "foreign_balances": [
+        { "currency": "USD", "balance": 1000.0, "balance_ils": 3500.0 },
+        { "currency": "EUR", "balance": 500.0, "balance_ils": 2000.0 }
+      ]
+    },
+    {
+      "account_id": "12-100-222222",
+      "currency": "ILS",
+      "current_balance": 4000.0,
+      "withdrawal_balance": 4000.0,
+      "credit_limit": 0.0,
+      "foreign_balances": []
+    }
+  ],
+  "cards": [
+    { "label": "Mastercard •1234", "upcoming_charge": 3000.0, "national_charge": 2500.0,
+      "online_charge": 500.0, "debit_date": "02/04/2026", "currency": "ILS" },
+    { "label": "Visa •5678", "upcoming_charge": 1500.0, "debit_date": "10/04/2026", "currency": "ILS" }
+  ]
+}

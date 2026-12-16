@@ -1,0 +1,11 @@
+# Your own data never goes into the repository.
+output/
+**/extraction/out.json
+*.xlsx
+*.json.part
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/settings.local.json
+.venv/
+my_categories.json

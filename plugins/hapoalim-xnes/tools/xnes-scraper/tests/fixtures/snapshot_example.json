@@ -1,0 +1,31 @@
+{
+  "account_number": "000-000000",
+  "generation_date": "01/03/2026",
+  "accuracy_date": "01/03/2026, at 10:30",
+  "holdings": [
+    {"security_name": "APPLE INC", "security_number": "100001", "last_rate": 200, "quantity": 10,
+     "value_ils": 7400, "value": 2000, "change_pct": 0.5, "daily_change": 10,
+     "cost_price": 150, "cost_change_pct": 33.33, "cost_change": 500, "cost_change_ils": 1850,
+     "holding_ratio": 24.53, "short": 0, "ai_recommendation": "Buy", "ai_rating": "80/100", "comment": "-"},
+    {"security_name": "EXAMPLE BOND ETF", "security_number": "100002", "last_rate": 50.25, "quantity": 40,
+     "value_ils": 7437, "value": 2010, "change_pct": -0.1, "daily_change": -2,
+     "cost_price": 52, "cost_change_pct": -3.37, "cost_change": -70, "cost_change_ils": -259,
+     "holding_ratio": 24.65, "short": 0, "ai_recommendation": "-", "ai_rating": "-", "comment": "-"},
+    {"security_name": "EXAMPLE TA-125 FUND", "security_number": "1100001", "last_rate": 2500, "quantity": 100,
+     "value_ils": 2500, "value": 2500, "change_pct": 1.2, "daily_change": 30,
+     "cost_price": 2000, "cost_change_pct": 25, "cost_change": 500, "cost_change_ils": 500,
+     "holding_ratio": 8.29, "short": 0, "ai_recommendation": "-", "ai_rating": "-", "comment": "-"},
+    {"security_name": "EXAMPLE TECH CORP", "security_number": "100003", "last_rate": 120.5, "quantity": 25.5,
+     "value_ils": 11369.18, "value": 3072.75, "change_pct": -2.3, "daily_change": -72.34,
+     "cost_price": 100, "cost_change_pct": 20.5, "cost_change": 522.75, "cost_change_ils": 1934.18,
+     "holding_ratio": 37.69, "short": 0, "ai_recommendation": "Hold", "ai_rating": "65/100", "comment": "-"},
+    {"security_name": "EXAMPLE WORLD ETF", "security_number": "100004", "last_rate": 90, "quantity": 5,
+     "value_ils": 1665, "value": 450, "change_pct": 0, "daily_change": 0,
+     "cost_price": 95, "cost_change_pct": -5.26, "cost_change": -25, "cost_change_ils": -92.5,
+     "holding_ratio": 5.52, "short": 0, "ai_recommendation": "", "ai_rating": "", "comment": ""}
+  ],
+  "cash": [
+    {"currency": "ILS", "balance": 1000, "label": "Online cash"},
+    {"currency": "USD", "balance": 250.5, "label": "Online cash"}
+  ]
+}

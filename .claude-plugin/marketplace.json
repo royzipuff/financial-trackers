@@ -1,0 +1,16 @@
+{
+  "name": "hapoalim-xnes-trackers",
+  "owner": { "name": "Roy" },
+  "metadata": {
+    "description": "Bank Hapoalim and Xnes trackers for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hapoalim-xnes",
+      "description": "Read-only snapshots of your own Bank Hapoalim and Xnes accounts, through Chrome while you're logged in.",
+      "version": "1.0.0",
+      "source": "./plugins/hapoalim-xnes"
+    }
+  ]
+}
