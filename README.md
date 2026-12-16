@@ -27,7 +27,7 @@ Then, in Claude Code:
 
 ```
 /plugin marketplace add royzipuff/financial-trackers
-/plugin install hapoalim-xnes@hapoalim-xnes-trackers
+/plugin install hapoalim-xnes@financial-trackers
 ```
 
 ## Use
@@ -58,6 +58,6 @@ own folder, so updates never touch your data.
 ## Updates
 
 Banks change their sites. When a scraper is fixed here, update with
-`/plugin marketplace update hapoalim-xnes-trackers` (or turn on auto-update in
+`/plugin marketplace update financial-trackers` (or turn on auto-update in
 `/plugin`). If a scrape breaks before that, ask Claude to look: each tool's
 `extraction/SELECTORS.md` explains how the site's data was mapped.
