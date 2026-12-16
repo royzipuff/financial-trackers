@@ -1,4 +1,4 @@
-# Hapoalim + Xnes trackers
+# Financial Trackers
 
 A Claude Code plugin that takes snapshots of your own Bank Hapoalim and Xnes
 (Excellence Xtrade Pro) accounts, through Chrome, while you are logged in.
