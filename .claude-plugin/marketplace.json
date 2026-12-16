@@ -7,10 +7,10 @@
   },
   "plugins": [
     {
-      "name": "hapoalim-xnes",
+      "name": "financial-trackers",
       "description": "Read-only snapshots of your own Bank Hapoalim and Xnes accounts, through Chrome while you're logged in.",
       "version": "1.0.0",
-      "source": "./plugins/hapoalim-xnes"
+      "source": "./plugins/financial-trackers"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "name": "hapoalim-xnes",
+  "name": "financial-trackers",
   "version": "1.0.0",
   "description": "Read-only snapshots of your own Bank Hapoalim (balances, cards, mortgage, MyTrade securities, card spending) and Xnes / Excellence holdings, taken through Chrome while you're logged in. Data stays on your computer.",
   "author": { "name": "Roy" },

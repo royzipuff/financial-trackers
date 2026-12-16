@@ -1,16 +1,16 @@
-# Maintaining the hapoalim-xnes plugin
+# Maintaining the financial-trackers plugin
 
 This repository is a Claude Code plugin marketplace with one plugin,
-`plugins/hapoalim-xnes/`. Users install it (README.md); this file is for working
+`plugins/financial-trackers/`. Users install it (README.md); this file is for working
 on the code.
 
 | Path | What |
 |---|---|
 | `.claude-plugin/marketplace.json` | The marketplace: lists the plugin |
-| `plugins/hapoalim-xnes/.claude-plugin/plugin.json` | The plugin. **Bump `version` (here and in marketplace.json) on every change users should get** |
-| `plugins/hapoalim-xnes/skills/*/SKILL.md` | The four commands. They refer to the plugin's files as `${CLAUDE_PLUGIN_ROOT}/…` and run from the user's data folder |
-| `plugins/hapoalim-xnes/reference/rules.md` | Login and safety rules every skill reads first |
-| `plugins/hapoalim-xnes/tools/` | The code: one folder per tool (`extraction/extract.js` runs in the logged-in page; a Python package builds the snapshot), plus `fx.py` (data folder, USD/NIS rate) and `scraper_fetch.py` |
+| `plugins/financial-trackers/.claude-plugin/plugin.json` | The plugin. **Bump `version` (here and in marketplace.json) on every change users should get** |
+| `plugins/financial-trackers/skills/*/SKILL.md` | The four commands. They refer to the plugin's files as `${CLAUDE_PLUGIN_ROOT}/…` and run from the user's data folder |
+| `plugins/financial-trackers/reference/rules.md` | Login and safety rules every skill reads first |
+| `plugins/financial-trackers/tools/` | The code: one folder per tool (`extraction/extract.js` runs in the logged-in page; a Python package builds the snapshot), plus `fx.py` (data folder, USD/NIS rate) and `scraper_fetch.py` |
 
 ## Rules
 
@@ -25,5 +25,5 @@ on the code.
 
 ## Tests
 
-Offline, on made-up data: `cd plugins/hapoalim-xnes/tools/<tool> && python3 -m pytest tests/ -q`.
-Validate the manifests: `claude plugin validate .` and `claude plugin validate plugins/hapoalim-xnes`.
+Offline, on made-up data: `cd plugins/financial-trackers/tools/<tool> && python3 -m pytest tests/ -q`.
+Validate the manifests: `claude plugin validate .` and `claude plugin validate plugins/financial-trackers`.
