@@ -30,6 +30,12 @@ Then, in Claude Code:
 /plugin install financial-trackers@financial-trackers
 ```
 
+The install only prints "Successfully installed"; it does not list the commands.
+They are the four in the table above. To see them in Claude Code, type
+`/financial-trackers` and pick from the menu (each also appears under its full
+name, e.g. `/financial-trackers:scrape-hapoalim`; the short `/scrape-hapoalim`
+works too). If they don't show up, restart Claude Code.
+
 ## Use
 
 Make a folder for your data and start Claude Code there:
